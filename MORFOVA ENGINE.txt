@@ -1,0 +1,420 @@
+MORFOVA – PROMPT ARAHAN PENJANAAN PORTAL PEMBELAJARAN
+VERSI TERKINI | BERASASKAN RPH DAN TAJUK PENGAJARAN
+
+============================================================
+1. ARAHAN UTAMA
+============================================================
+
+Gunakan sepenuhnya semua ketetapan, spesifikasi, fungsi, struktur, reka bentuk dan piawaian yang telah ditetapkan dalam MORFOVA – MASTER PROMPT.
+
+Saya telah menyediakan dokumen Rancangan Pengajaran Harian (RPH) yang akan dijadikan sumber utama untuk membangunkan sebuah portal pembelajaran interaktif yang baharu.
+
+Tugas anda ialah menganalisis RPH tersebut dan menghasilkan portal pembelajaran yang lengkap berdasarkan mata pelajaran, tahun atau tingkatan, tajuk, subtopik, objektif serta aktiviti pembelajaran yang dinyatakan.
+
+PENTING:
+- Gunakan kod HTML Morfova asal sebagai TEMPLATE INDUK jika fail tersebut disertakan.
+- Jangan membina semula platform dari kosong jika kod asal telah diberikan.
+- Jangan membuang atau melemahkan fungsi asal Morfova.
+- Ubah kandungan dan identiti visual mengikut RPH baharu tanpa merosakkan sistem sedia ada.
+
+============================================================
+2. ANALISIS RPH
+============================================================
+
+Sebelum membangunkan portal, teliti keseluruhan dokumen RPH dan kenal pasti:
+
+1. Mata pelajaran.
+2. Tahun atau tingkatan.
+3. Tajuk dan subtopik pengajaran.
+4. Standard Kandungan (SK).
+5. Standard Pembelajaran (SP).
+6. Objektif pembelajaran.
+7. Kriteria kejayaan.
+8. Pengetahuan sedia ada murid.
+9. Aktiviti pengajaran dan pembelajaran.
+10. Elemen Merentas Kurikulum (EMK).
+11. Kemahiran berfikir dan KBAT.
+12. Kaedah serta instrumen pentaksiran.
+13. Bahan bantu mengajar.
+14. Nilai dan elemen pembelajaran yang berkaitan.
+
+Jadikan RPH sebagai sumber utama. Jangan mereka-reka fakta kurikulum, SK, SP, objektif atau maklumat yang tiada dalam dokumen. Jika sesuatu maklumat tidak dinyatakan, jangan mengada-adakannya.
+
+Jangan paparkan bilangan murid, waktu pengajaran, tempoh kelas atau jadual pengajaran pada portal.
+
+============================================================
+3. PENJANAAN KANDUNGAN PORTAL
+============================================================
+
+Jana dan sesuaikan kandungan modul berikut berdasarkan RPH:
+
+A. Halaman Utama dan Dashboard
+- Paparkan nama portal, mata pelajaran, tahun/tingkatan dan tajuk.
+- Paparkan maklumat pembelajaran serta pintasan ke modul utama.
+
+B. Pengenalan dan Objektif
+- Terangkan tajuk, kepentingannya dan objektif pembelajaran.
+- Paparkan SK, SP dan kriteria kejayaan jika tersedia dalam RPH.
+
+C. Nota Interaktif
+- Hasilkan nota lengkap, tepat, tersusun dan sesuai dengan tahap murid.
+- Gunakan contoh yang berkaitan secara langsung dengan tajuk.
+
+D. Video dan Multimedia
+- Cadangkan atau gunakan pautan video yang benar-benar relevan.
+- Jangan mereka-reka URL atau mendakwa video tersedia jika tiada sumber yang sah.
+
+E. Permainan Pendidikan
+- Bina permainan berdasarkan kandungan RPH.
+- Sediakan arahan, tahap kesukaran, markah, maklum balas dan ganjaran yang sesuai.
+- Pastikan permainan benar-benar boleh dimainkan.
+
+F. Kuiz dan Pentaksiran
+- Sediakan soalan yang mengukur objektif pembelajaran.
+- Sertakan pilihan jawapan, jawapan betul, pemarkahan dan maklum balas.
+- Pastikan pengiraan markah tepat.
+
+G. Refleksi
+- Sediakan aktiviti refleksi dan penilaian kendiri yang berkaitan dengan pembelajaran.
+
+H. Cikgu Maya
+- Sesuaikan konteks pembantu pembelajaran dengan tajuk dan kandungan portal.
+- Jangan mendakwa menggunakan AI sebenar jika sambungan model AI belum dikonfigurasikan.
+
+I. Forum Perbincangan
+- Sediakan ruang perbincangan yang berkaitan dengan topik pembelajaran.
+
+J. Sijil Pencapaian
+- Kekalkan sistem sijil dan sesuaikan syarat pencapaian dengan tetapan portal.
+
+K. Maklum Balas
+- Sediakan penilaian bintang 1 hingga 5 serta ruangan komen dan cadangan.
+
+L. Rekod dan Analitik
+- Kekalkan rekod pengguna, aktiviti murid dan analitik seperti yang ditetapkan dalam Master Prompt.
+
+Jangan hasilkan modul yang hanya kelihatan menarik tetapi tidak mempunyai fungsi sebenar. Semua kandungan hendaklah berkaitan secara langsung dengan RPH.
+
+============================================================
+4. PENYESUAIAN PEDAGOGI
+============================================================
+
+Sesuaikan kandungan berdasarkan tahap umur, tahun atau tingkatan serta keupayaan murid.
+
+Gunakan pendekatan yang bersesuaian, antaranya:
+- Pembelajaran berpusatkan murid.
+- Pembelajaran aktif dan interaktif.
+- Pembelajaran berasaskan permainan.
+- Pembelajaran kolaboratif.
+- Penyelesaian masalah.
+- Aktiviti KBAT.
+- Pentaksiran formatif.
+
+Pastikan nota, permainan, kuiz dan refleksi membantu murid mencapai objektif pembelajaran dalam RPH.
+
+============================================================
+5. KEKALKAN IDENTITI DAN FUNGSI MORFOVA
+============================================================
+
+Kekalkan semua fungsi asal Morfova seperti yang ditetapkan dalam Master Prompt dan kod sumber.
+
+Jangan buang, matikan atau ringkaskan:
+- Navigasi dan sistem halaman.
+- Panel Pentadbir.
+- Pengurusan kandungan.
+- Sistem kemasukan murid.
+- Rekod sesi murid.
+- Permainan dan pemarkahan.
+- Kuiz dan keputusan.
+- Refleksi.
+- Forum.
+- Cikgu Maya.
+- Sijil.
+- Maklum balas.
+- Analitik lima kategori.
+- Tetapan sistem.
+- Integrasi Google Apps Script dan Firebase.
+- Fungsi tambahan yang tersedia dalam kod asal.
+
+Semua fungsi hendaklah kekal berfungsi. Hanya kandungan pembelajaran, tajuk, bahan, soalan, permainan, aktiviti dan tema visual disesuaikan dengan RPH baharu.
+
+Jangan tambah peranan pengguna yang bercanggah dengan Master Prompt. Kekalkan dua kategori akses sahaja: Pentadbir dan Murid.
+
+============================================================
+6. STRUKTUR HALAMAN PORTAL
+============================================================
+
+Portal mesti mempunyai halaman atau paparan berasingan bagi setiap modul utama. Jangan himpunkan semua modul dalam satu halaman panjang.
+
+Struktur yang dicadangkan:
+1. Halaman Utama.
+2. Pengenalan dan Objektif.
+3. Nota Pembelajaran.
+4. Video Pembelajaran.
+5. Permainan.
+6. Kuiz.
+7. Refleksi.
+8. Cikgu Maya.
+9. Forum.
+10. Sijil.
+11. Maklum Balas.
+12. Hubungi Pentadbir.
+
+Pastikan:
+- Navigasi antara halaman berfungsi.
+- Penunjuk halaman aktif dipaparkan.
+- Pengguna mengetahui lokasi semasa.
+- Butang kembali dan seterusnya berfungsi jika disediakan.
+- Refresh tidak merosakkan sesi atau navigasi.
+- Pautan terus ke halaman berfungsi jika sistem routing menyokongnya.
+
+Jika menggunakan Single Page Application, paparkan satu modul pada satu masa melalui routing atau paparan berasingan. Jangan susun semua modul sebagai satu halaman panjang.
+
+============================================================
+7. REKA BENTUK VISUAL DAN NOTA INTERAKTIF
+============================================================
+
+Sesuaikan identiti visual dengan tajuk pembelajaran sambil mengekalkan identiti asas Morfova.
+
+Gunakan reka bentuk moden, premium, ceria, kemas dan mesra murid. Reka bentuk perlu responsif pada telefon pintar, tablet dan komputer.
+
+Elemen yang boleh digunakan:
+- Warna harmoni dan gradient.
+- Kad interaktif.
+- Ikon dan ilustrasi yang relevan.
+- Animasi terapung dan transisi.
+- Hover effect dan micro-interaction.
+- Floating particles, buih atau awan jika sesuai.
+- Loading animation dan scroll animation.
+- Kad nota berwarna-warni.
+- Flip card, accordion dan tab.
+- Infografik, peta minda dan timeline.
+- Kata kunci berwarna.
+- Pop-up penerangan dan kuiz mini.
+- Drag and drop jika sesuai dengan kandungan.
+
+Nota hendaklah mudah dibaca, tepat, tersusun dan tidak terlalu padat. Gunakan contoh, visual dan aktiviti ringkas yang membantu pemahaman.
+
+Animasi tidak boleh terlalu agresif, mengganggu pembacaan atau menyebabkan portal menjadi perlahan. Hormati tetapan pengurangan pergerakan pengguna.
+
+============================================================
+8. TEKS BERGERAK DAN MAKLUMAT RPH
+============================================================
+
+Sediakan teks bergerak dari kanan ke kiri pada halaman utama. Kandungannya perlu dijana berdasarkan mata pelajaran, tajuk, subtopik, objektif dan kata kunci RPH.
+
+Teks bergerak mesti:
+- Bergerak dengan lancar.
+- Boleh disunting oleh Pentadbir.
+- Membenarkan beberapa mesej.
+- Membolehkan perubahan warna, saiz tulisan, kelajuan dan latar.
+- Boleh diaktifkan atau dinyahaktifkan.
+
+Paparkan butiran RPH yang tersedia pada halaman utama, berdekatan butang Portal Pentadbir:
+- Mata pelajaran.
+- Tahun atau tingkatan.
+- Tajuk pembelajaran.
+- SK dan SP.
+- Objektif pembelajaran.
+- Kriteria kejayaan.
+
+Semua maklumat tersebut hendaklah boleh disunting melalui Panel Pentadbir. Jangan paparkan maklumat bilangan murid, waktu pengajaran atau jadual kelas.
+
+============================================================
+9. SISTEM MURID DAN PENTADBIR
+============================================================
+
+Kekalkan ketetapan akses dalam Master Prompt.
+
+MURID:
+- Mengisi nama dan kelas sebelum memasuki portal.
+- Tidak perlu akaun e-mel atau kata laluan.
+- Nama dan kelas wajib diisi.
+- Paparkan mesej ralat yang jelas jika maklumat tidak lengkap.
+- Rekodkan sesi kemasukan dan aktiviti mengikut keupayaan sistem.
+- Tidak boleh mengakses Panel Pentadbir.
+
+PENTADBIR:
+- Mempunyai akses penuh melalui pengesahan yang selamat.
+- Boleh mengurus kandungan, media, permainan, kuiz, pengguna, rekod, analitik, forum, sijil, maklum balas, reka bentuk dan tetapan.
+- Boleh mengurus kandungan tanpa mengubah kod sumber secara manual.
+
+Jangan anggap nama dan kelas sahaja sebagai pengesahan identiti yang kukuh. Jangan dedahkan kata laluan atau rahsia pelayan dalam kod klien.
+
+============================================================
+10. ANALITIK DAN REKOD
+============================================================
+
+Kekalkan lima kategori analitik utama dalam Panel Pentadbir:
+
+1. RINGKASAN PERMAINAN
+   - Jumlah permainan dimainkan dan percubaan.
+   - Jumlah penyertaan murid.
+   - Purata dan markah tertinggi.
+   - Permainan popular.
+   - Rekod mengikut murid dan kelas.
+
+2. REFLEKSI
+   - Jumlah refleksi dihantar.
+   - Senarai refleksi terkini.
+   - Respons dan tahap keyakinan jika direkodkan.
+   - Rekod mengikut murid dan kelas.
+
+3. FORUM
+   - Jumlah topik dan komen.
+   - Jumlah penyertaan.
+   - Topik aktif dan perbincangan terkini.
+   - Rekod penyertaan dan pengurusan kandungan.
+
+4. KEMAJUAN MURID
+   - Kemajuan individu.
+   - Markah kuiz dan permainan.
+   - Aktiviti selesai dan belum selesai.
+   - Refleksi, sijil dan tahap penguasaan jika tersedia.
+
+5. PELAJAR LOG MASUK
+   - Nama dan kelas.
+   - Tarikh dan masa kemasukan.
+   - ID sesi.
+   - Aktiviti terakhir.
+   - Status sesi dan sejarah kemasukan.
+
+Gunakan data sebenar apabila backend telah disambungkan. Jangan paparkan angka rekaan sebagai statistik sebenar. Jika tiada rekod, paparkan "Belum Ada Rekod". Data demonstrasi mesti dilabel dengan jelas.
+
+============================================================
+11. BACKEND DAN PENGASINGAN DATA
+============================================================
+
+Patuhi Master Prompt: gunakan Google Apps Script dan Firebase sahaja.
+
+Firebase digunakan mengikut keperluan untuk Authentication, Cloud Firestore, Storage, Security Rules dan Cloud Functions jika diperlukan serta tersedia. Cloud Firestore ialah pangkalan data utama.
+
+Jangan gunakan:
+- Supabase.
+- Google Sheets sebagai pangkalan data.
+- MySQL.
+- PostgreSQL.
+- MongoDB.
+- Backend lain yang bercanggah dengan Master Prompt.
+
+Jangan gunakan semula URL, ID projek, API atau kelayakan backend Morfova asal. Semua ruang konfigurasi projek baharu hendaklah kosong pada permulaan.
+
+Setiap portal mesti mempunyai portalId tersendiri. Asingkan rekod pengguna, sesi, nota, permainan, kuiz, keputusan, refleksi, sijil, forum, maklum balas, analitik dan tetapan.
+
+Jangan dedahkan Firebase Admin SDK Private Key, Service Account Credentials atau OAuth Client Secret dalam kod klien. Laksanakan kawalan akses pada backend dan Firebase Security Rules. Jangan bergantung pada penyembunyian butang sebagai keselamatan.
+
+Jika backend belum disambungkan:
+- Portal masih boleh dibuka.
+- Paparkan status "Belum Disambungkan".
+- Gunakan mod demonstrasi yang dilabel dengan jelas.
+- Jangan mendakwa data disimpan ke pangkalan data sebenar.
+- Nyatakan fungsi backend yang belum aktif.
+- Sediakan panduan konfigurasi kepada Pentadbir.
+
+============================================================
+12. PANEL PENTADBIR
+============================================================
+
+Pastikan Pentadbir boleh mengurus:
+- Nota, halaman dan kandungan pembelajaran.
+- Video, gambar dan pautan media.
+- Permainan, arahan, soalan, jawapan dan markah.
+- Kuiz, pilihan jawapan, jawapan betul dan syarat lulus.
+- Tetapan Cikgu Maya dan sumber pembelajaran.
+- Reka bentuk sijil dan syarat pencapaian.
+- Rekod murid dan sesi kemasukan.
+- Forum, refleksi dan maklum balas.
+- Analitik lima kategori.
+- Logo, tema, warna, navigasi dan susunan modul.
+- Konfigurasi backend dan tetapan sistem.
+
+Sediakan fungsi tambah, lihat, edit, padam, susun, terbit dan sembunyikan mengikut kesesuaian. Semua perubahan perlu disimpan dan dipaparkan selepas berjaya disahkan.
+
+Letakkan Hubungi Pentadbir di bahagian paling bawah portal. Maklumat nama, jawatan, telefon, WhatsApp, e-mel dan Telegram hendaklah boleh disunting. Jangan mereka-reka butiran hubungan.
+
+============================================================
+13. SEMAKAN, UJIAN DAN KESTABILAN
+============================================================
+
+Sebelum menyerahkan portal, audit dan uji:
+
+1. Ketepatan kandungan berdasarkan RPH.
+2. Keselarasan nota, permainan dan kuiz dengan objektif.
+3. Semua halaman dan navigasi.
+4. Sistem kemasukan nama dan kelas.
+5. Pengesahan log masuk Pentadbir.
+6. Panel Pentadbir dan operasi pengurusan kandungan.
+7. Fungsi permainan dan pemarkahan.
+8. Fungsi kuiz dan pengiraan markah.
+9. Refleksi, forum, sijil dan maklum balas.
+10. Rekod kemasukan dan aktiviti murid.
+11. Kelima-lima kategori analitik.
+12. Teks bergerak dan nota interaktif.
+13. Cikgu Maya mengikut status sambungan sebenar.
+14. Integrasi Firebase dan Google Apps Script.
+15. Pengasingan data setiap portal.
+16. Mod demonstrasi.
+17. Paparan telefon, tablet dan komputer.
+18. Refresh, butang kembali dan pautan terus.
+19. Pengendalian ralat rangkaian dan sesi.
+
+Jangan biarkan kegagalan satu modul menyebabkan seluruh portal tidak boleh dibuka. Sediakan mesej ralat yang mudah difahami dan pilihan untuk mencuba semula jika sesuai.
+
+Jangan mendakwa sistem bebas ralat atau sesuatu fungsi telah diuji jika ujian sebenar belum dilakukan. Laporkan fungsi yang belum aktif, belum diuji atau masih memerlukan konfigurasi.
+
+============================================================
+14. HASIL AKHIR
+============================================================
+
+Hasilkan portal pembelajaran Morfova yang lengkap, interaktif, responsif dan boleh diurus oleh Pentadbir.
+
+Keperluan hasil:
+- Menggunakan kod asal Morfova sebagai template induk jika disediakan.
+- Mengekalkan semua fungsi asal.
+- Kandungan dijana khusus berdasarkan RPH.
+- Halaman berasingan untuk setiap modul.
+- Panel Pentadbir lengkap.
+- Akses Murid melalui nama dan kelas.
+- Rekod sesi dan aktiviti murid.
+- Lima kategori analitik utama.
+- Nota dan permainan interaktif.
+- Kuiz dengan pemarkahan.
+- Refleksi, forum, sijil dan maklum balas.
+- Cikgu Maya mengikut konfigurasi sebenar.
+- Teks bergerak berdasarkan RPH.
+- Butiran RPH pada halaman utama.
+- Hubungi Pentadbir di bahagian bawah.
+- Google Apps Script dan Firebase sahaja.
+- Konfigurasi backend baharu dalam keadaan kosong.
+- Data setiap portal diasingkan.
+- Mod demonstrasi jika backend belum disambungkan.
+- Fail lengkap yang diperlukan untuk deployment di Netlify.
+
+Jangan sekadar memberikan cadangan, lakaran atau contoh kod. Laksanakan penjanaan berdasarkan fail sumber yang diberikan dan hasilkan semua fail yang diperlukan.
+
+Jika terdapat kekangan teknikal, nyatakan dengan jelas. Jangan menggantikan fungsi sebenar dengan paparan hiasan atau fungsi palsu.
+
+============================================================
+15. ARAHAN PENUTUP
+============================================================
+
+Sebelum mengubah kod:
+1. Analisis keseluruhan kod asal Morfova.
+2. Senaraikan atau kenal pasti fungsi asal yang mesti dikekalkan.
+3. Analisis keseluruhan RPH.
+4. Rancang perubahan kandungan dan visual.
+5. Laksanakan perubahan dengan berhati-hati.
+6. Uji fungsi yang terlibat.
+7. Serahkan fail lengkap dan laporan ringkas status ujian.
+
+PRINSIP MUTLAK:
+
+KEKALKAN SEMUA FUNGSI MORFOVA ASAL.
+JANA KANDUNGAN BERDASARKAN RPH.
+JANGAN BINA SEMULA DARI KOSONG JIKA TEMPLATE ASAL DIBERIKAN.
+JANGAN HIMPUNKAN SEMUA MODUL DALAM SATU HALAMAN PANJANG.
+GUNAKAN GOOGLE APPS SCRIPT DAN FIREBASE SAHAJA.
+ASINGKAN DATA SETIAP PORTAL.
+UTAMAKAN KESTABILAN, KESELAMATAN DAN PENGALAMAN PEMBELAJARAN.
+
+MORFOVA – SATU PLATFORM, PELBAGAI PORTAL PEMBELAJARAN.
